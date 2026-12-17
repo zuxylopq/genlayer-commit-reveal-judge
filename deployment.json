@@ -1,0 +1,44 @@
+{
+  "network": "studionet",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "contract_address": "0x49Dcf063508e779438CF0A889Ced892F0BB968de",
+  "deploy_tx": "0x0ac65e995773160dc4bdedd1d621b3750daf7beaf845bb36331396dd73f6ac48",
+  "deployer": "0x94EeB58006f85c17aFEe48963A2f4766b0161bCD",
+  "demo_case": {
+    "case_id": "demo-python-release-year",
+    "question": "In what year was the Python programming language first released?",
+    "position_a": "Python was first released in 1991.",
+    "position_b": "Python was first released in 2000.",
+    "party_a": "0x94EeB58006f85c17aFEe48963A2f4766b0161bCD",
+    "party_b": "0x53725a16133D6936b4052f47f7B5031952f2cc6c",
+    "party_b_note": "throwaway testnet account generated in memory for the demo; key never saved",
+    "evidence_a": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "evidence_b": "https://docs.python.org/3/faq/general.html",
+    "txs": {
+      "create": "0x236a79acfc3bc339964020461c95a32543449421bd68e980c9c3c69661546667",
+      "commitA": "0xc444f53f626c20cc851e76935ac1e3d5047e895c24de48494c34adbb86dc8944",
+      "commitB": "0xeccaa8e5b2d7a47bb001a6a51ee43048855109c55dd13ba5c581942e6e0ae601",
+      "revealA": "0x26f2455f262664c90c43e017e20bf5895c73440e5933ab0a51dcfb2307815b2c",
+      "revealB": "0x105ae76d88ce73b4e6a6d2d9000083efd1f56c26b55aab6cff9ba0b0e72edb2e",
+      "adjudicate": "0xccf40f5df44e72cce058b97a3a2881792d18673170dbaf4b61ee0b10ed33acf2"
+    },
+    "record": {
+      "question": "In what year was the Python programming language first released?",
+      "position_a": "Python was first released in 1991.",
+      "position_b": "Python was first released in 2000.",
+      "party_a": "0x94EeB58006f85c17aFEe48963A2f4766b0161bCD",
+      "party_b": "0x53725a16133D6936b4052f47f7B5031952f2cc6c",
+      "creator": "0x94EeB58006f85c17aFEe48963A2f4766b0161bCD",
+      "phase": "DECIDED",
+      "commitment_a": "0d37dce2c7e619d8f337de538db4c10b194a9d3223c79da5f5f77d774bf72801",
+      "commitment_b": "06c0402b8528a0562d51545c3acf47b2ed252fe515eab70b118ed156d3e82023",
+      "evidence_a": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+      "evidence_b": "https://docs.python.org/3/faq/general.html",
+      "verdict": "A_STRONGER"
+    },
+    "phase": "DECIDED",
+    "verdict": "A_STRONGER"
+  },
+  "deployed_at": "2026-12-17T03:36:01.652Z"
+}
